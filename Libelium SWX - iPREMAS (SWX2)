@@ -42,7 +42,7 @@ char SD_FILENAME[] = "IOTDATA.TXT";
 // PARAMETERS TO CONFIGURE 4G RADIO
 //===================================================================
 // TODO: Check
-char apn[] = "internet";
+char apn[] = "postm2m.lu";
 char login[] = "";
 char password[] = "";
 char PIN[] = "";
